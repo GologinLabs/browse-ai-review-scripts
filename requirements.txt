@@ -1,0 +1,5 @@
+httpx==0.28.1
+playwright==1.65.2
+pydantic==2.14.4
+anthropic==2.14.0
+openai==3.60.0

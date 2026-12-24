@@ -1,0 +1,13 @@
+# Run 1: original, no cache
+repair needed: [Errno 2] No such file or directory: 'cache.json'
+{"rows": [{"name": "Trail Runner 3", "price": 89.0, "rating": 4.6, "stock": "In stock"}, {"name": "Harbor Rain Jacket", "price": 129.5, "rating": 4.2, "stock": "Low stock"}, ... 10 more], "llm_calls": 1, "usage": [{"model": "gpt-5.4-mini", "input_tokens": 984, "output_tokens": 66}], "selectors": {"row": ".product-table tbody tr.product-row", "name": {"css": ".p-name", "attr": null}, "price": {"css": ".p-price", "attr": null}, "rating": {"css": ".p-rating", "attr": null}, "stock": {"css": ".p-stock", "attr": null}}}
+
+# Run 2: original
+{"rows": [{"name": "Trail Runner 3", "price": 89.0, "rating": 4.6, "stock": "In stock"}, {"name": "Harbor Rain Jacket", "price": 129.5, "rating": 4.2, "stock": "Low stock"}, ... 10 more], "llm_calls": 0, "usage": [], "selectors": {"row": ".product-table tbody tr.product-row", "name": {"css": ".p-name", "attr": null}, "price": {"css": ".p-price", "attr": null}, "rating": {"css": ".p-rating", "attr": null}, "stock": {"css": ".p-stock", "attr": null}}}
+
+# Run 3: redesign
+repair needed: selectors matched no rows
+{"rows": [{"name": "Trail Runner 3", "price": 89.0, "rating": 4.6, "stock": "In stock"}, {"name": "Harbor Rain Jacket", "price": 129.5, "rating": 4.2, "stock": "Low stock"}, ... 10 more], "llm_calls": 1, "usage": [{"model": "gpt-5.4-mini", "input_tokens": 1164, "output_tokens": 66}], "selectors": {"row": ".catalog-grid .tile", "name": {"css": ".tile__title", "attr": null}, "price": {"css": ".tile__cost", "attr": null}, "rating": {"css": ".stars", "attr": "aria-label"}, "stock": {"css": ".badge", "attr": null}}}
+
+# Run 4: redesign
+{"rows": [{"name": "Trail Runner 3", "price": 89.0, "rating": 4.6, "stock": "In stock"}, {"name": "Harbor Rain Jacket", "price": 129.5, "rating": 4.2, "stock": "Low stock"}, ... 10 more], "llm_calls": 0, "usage": [], "selectors": {"row": ".catalog-grid .tile", "name": {"css": ".tile__title", "attr": null}, "price": {"css": ".tile__cost", "attr": null}, "rating": {"css": ".stars", "attr": "aria-label"}, "stock": {"css": ".badge", "attr": null}}}
